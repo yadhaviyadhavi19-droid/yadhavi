@@ -1,0 +1,6 @@
+{
+  "name": "FutureMe",
+  "description": "A cinematic, futuristic interactive platform to visualize your future self, celebrate achievements, and map your journey ahead powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
